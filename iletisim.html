@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Uygulama-İletişim</title>
+
+    <!-- ! Bootstrap Icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- ! Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!-- ! External CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <div class="iletisim py-3 bg-krem">
+      <!-- ! Navbar -->
+      <nav class="navbar navbar-expand-lg bg-krem mx-6 rounded-pill px-5 py-0">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">
+            <img class="w-70 rounded-circle" src="img/logo.jpg" alt="" />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav gap-0 gap-lg-4">
+              <li class="nav-item">
+                <a class="nav-link fw-bolder" aria-current="page" href="index.html"
+                  >Anasayfa</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fw-bolder" href="hakkimizda.html">Hakkımızda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fw-bolder" href="menü.html">Menü</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fw-bolder" href="blog.html">Blog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fw-bolder" href="iletisim.html">İletişim</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <!-- ! Whatsapp İcon -->
+      <div
+        class="w-70 bg-success rounded-4 d-flex justify-content-center align-items-center position"
+      >
+        <i class="bi bi-whatsapp fs-1 text-white"></i>
+      </div>
+    </div>
+
+    <!-- ! İletişim Bilgileri -->
+    <div class="row px-6 bg-krem py-5 mx-0">
+        <div class="col-12 col-md-6 mb-3 mb-md-0 ">
+            <h3 class="iletisim-baslik fw-bold text-yesil text-center">İLETİŞİM</h3>
+            <input type="text" class="mb-2 form-control shadow-none border-0 iletisim-input" placeholder="İsim soyisim">
+            <input type="tel" class="mb-2 form-control shadow-none border-0 iletisim-input" placeholder="Telefon Numarası">
+            <input type="email" class="mb-2 form-control shadow-none border-0 iletisim-input" placeholder="Email Adresi">
+            <textarea class="form-control shadow-none border-0 iletisim-input" placeholder="Mesajınızı giriniz..." name="" id="" cols="30" rows="10"></textarea>
+            <button class="btn btn-success mt-3 w-100 py-2">Gönder</button>
+        </div>
+        <div class="col-12 col-md-6 mb-3 mb-md-0 order-first order-md-0">
+            <iframe class="w-100 h-100" src="https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d100944.9885398021!2d29.007872495936976!3d37.754148215952085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0x14c73f1dd31aef45%3A0x54c159d6cb445289!2sMehmet%C3%A7ik%2C%20Do%C4%9Fan%20Demircio%C4%9Flu%20Cd.%20No%3A2%2C%2020170%20Denizli%20Merkezefendi%2FDenizli!3m2!1d37.7541769!2d29.0902735!5e0!3m2!1str!2str!4v1758738884799!5m2!1str!2str" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+    <hr class="my-0">
+
+    <!-- ! İletişim İle İlgili Detaylı Bilgi Alanı -->
+    <div class="row px-6 bg-krem py-5 mx-0 justify-content-center">
+        <div class="mb-5 mb-md-0 col-12 col-sm-6 col-md-4 text-center">
+            <div class="text-yesil">
+                <i class="bi bi-telephone-fill display-5"></i>
+                <h3 class="mb-0 fw-bold fs-2">Bize Ulaşın</h3>
+                <p class="mb-0">+(90) 517 117 17 17</p>
+                <p class="mb-0">info@coffeepoint.com</p>
+            </div>
+        </div>
+        <div class="mb-5 mb-md-0 col-12 col-sm-6 col-md-4 text-center">
+            <div class="text-yesil">
+                <i class="bi bi-geo-alt-fill display-5"></i>
+                <h3 class="mb-0 fw-bold fs-2">Bizi Ziyaret Edin</h3>
+                <p class="mb-0">Mavişehir, 2040. Sk. No:104, 35540 <br>
+                    Karşıyaka/İzmir</p>
+            </div>
+        </div>
+        <div class="mb-5 mb-md-0 col-12 col-sm-6 col-md-4 text-center">
+            <div class="text-yesil">
+                <i class="bi bi-clock-fill display-5"></i>
+                <h3 class="mb-0 fw-bold fs-2">Çalışma Saatlerimiz</h3>
+                <p class="mb-0">Haftaiçi her gün <br>
+                    Saat 10:00 - 00:00</p>
+            </div>
+        </div>
+    </div>
+    <hr class="my-0">
+
+        <!-- ! Footer -->
+        <footer class="py-5 bg-krem px-6">
+            <div class="row d-flex align-items-center justify-content-center">
+                <div class="mb-5 mb-md-0 col-12 col-sm-6 col-md-4 d-flex flex-column text-center">
+                    <h3 class="fs-4 fw-bold text-yesil">KURUMSAL</h3>
+                    <a class="text-yesil text-decoration-none" href="#">Anasayfa</a>
+                    <a class="text-yesil text-decoration-none" href="#">Anasayfa</a>
+                    <a class="text-yesil text-decoration-none" href="#">Anasayfa</a>
+                    <a class="text-yesil text-decoration-none" href="#">Anasayfa</a>
+                    <a class="text-yesil text-decoration-none" href="#">Anasayfa</a>
+                    <a class="text-yesil text-decoration-none" href="#">Anasayfa</a>
+                    <a class="text-yesil text-decoration-none" href="#">Anasayfa</a>
+                    <a class="text-yesil text-decoration-none" href="#">Anasayfa</a>
+                </div>
+                <div class="mb-5 mb-md-0 col-12 col-sm-6 col-md-4 text-center order-first order-md-0">
+                    <img class="w-70 rounded-circle" src="img/logo.jpg" alt="">
+                    <h4 class="text-yesil fw-bold mt-4">YENİLİKLERDEN <br> HABERDAR OLUN</h4>
+                    <input class="logo-input form-control shadow-none border-0 rounded-pill" type="text" placeholder="Email giriniz...">
+    
+                    <div class="sosyal-media d-flex justify-content-center gap-3 mt-4">
+                        <div class="instagram w-40 bg-yesil rounded-circle d-flex align-items-center justify-content-center">
+                            <i class="text-white fs-3 bi bi-instagram"></i>
+                        </div>
+                        <div class="facebook w-40 bg-yesil rounded-circle d-flex align-items-center justify-content-center">
+                            <i class="text-white fs-3 bi bi-facebook"></i>
+                        </div>
+                        <div class="youtube w-40 bg-yesil rounded-circle d-flex align-items-center justify-content-center">
+                            <i class="text-white fs-3 bi bi-youtube"></i>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="mb-5 mb-md-0 col-12 col-sm-6 col-md-4 d-flex flex-column text-center">
+                    <h3 class="fs-4 fw-bold text-yesil">İLETİŞİM</h3>
+                    <p class="mb-0">Mavişehir, 2040. Sk. No:104, 35540 <br>
+                        Karşıyaka/İzmir</p>
+                    <p class="mb-0">Sakarya, Kıbrıs Şehitleri Cd. No:46, 17200 <br>
+                        Biga/Çanakkale</p>
+                    <p class="mb-0">+(90) 517 117 17 17 <br>
+                        +(90) 517 118 18 18</p>
+                    <p class="mb-0">coffeepoint@gmail.com <br>
+                        info@coffeepoint.com</p>
+                </div>
+            </div>
+        </footer>
+        <p class="py-3 bg-yesil mb-0 text-krem fw-bold text-center">Created By KodKoloni | All Rigths Reserved</p>
+
+    <!-- ! Bootstrap JS CDN -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

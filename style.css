@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+/* body{
+    height: 5000px;
+} */
+
+.hero-image{
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.543),rgba(0, 0, 0, 0.22)),url("img/bcg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.w-70{
+    width: 70px;
+    height: 70px;
+}
+
+.w-40{
+    width: 50px;
+    height: 50px;
+}
+
+.bg-krem{
+    background-color: #E5E4CA;
+}
+
+.bg-yesil{
+    background-color: #3E4B39;
+}
+
+.text-krem{
+    color: #E5E4CA;
+}
+
+.text-yesil{
+    color: #3E4B39;
+}
+
+.mx-6{
+    margin-inline: 10%;
+}
+
+.start-60{
+    left: 60%;
+}
+
+.btn-outline-secondary{
+    --bs-btn-color: #E5E4CA;
+    --bs-btn-border-color: #E5E4CA;
+    --bs-btn-hover-bg: #E5E4CA;
+}
+
+.position{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+}
+
+.yükseklik{
+    height: 400px;
+}
+
+.px-6{
+    padding-inline: 12%;
+}
+
+.overlay{
+    width: 100%;
+    height: 400px;
+    background-color: black;
+    position: absolute;
+    top: -100%;
+    transition: 0.3s all;
+}
+
+.one-cikan{
+    overflow: hidden;
+}
+
+.one-cikan:hover .overlay{
+    top: 0;
+    opacity: 0.6;
+}
+
+.position-blog{
+    position: absolute;
+    bottom: 0;
+    width: 96%;
+}
+
+img{
+    transition: 0.3s all;
+}
+
+.col:hover img{
+    margin-top: -50px;
+}
+
+.blog-content:hover img{
+    margin-top: -50px;
+}
+
+.sosyal-media .instagram:hover{
+    background-color: purple;
+    cursor: pointer;
+}
+.sosyal-media .facebook:hover{
+    background-color: blue;
+    cursor: pointer;
+}
+.sosyal-media .youtube:hover{
+    background-color: red;
+    cursor: pointer;
+}
+
+.logo-input{
+    color: #3E4B39 !important;
+}
+
+.logo-input::placeholder{
+    color: #3E4B39;
+}
+
+.logo-input:focus{
+    outline: 2px solid #3E4B39 !important;
+    background-color: #E5E4CA;
+}
+
+.yükseklik{
+    height: 400px;
+}
+
+.iletisim-baslik{
+    font-family: "Dancing Script", cursive;
+}
+
+.iletisim-input{
+    color: #3E4B39 !important;
+}
+
+.iletisim-input::placeholder{
+    color: #3E4B39;
+}
+
+.iletisim-input:focus{
+    outline: 1px solid #3E4B39;
+}
+
+.btn-success{
+    --bs-btn-color: #E5E4CA;
+    --bs-btn-bg: #3E4B39;
+    --bs-btn-border-color: #E5E4CA;
+    --bs-btn-hover-color: #E5E4CA;
+    --bs-btn-hover-bg: #3E4B39;
+    --bs-btn-hover-border-color: #3E4B39;
+    transition: 0.3s all !important;
+}
+
+.btn-success:hover{
+    transform: scale(0.9);
+}
+
+
+/* ! Menü Sayfası */
+.slider{
+    overflow: hidden;
+    width: 100%;
+    height: 300px;
+}
+
+.slider-content{
+    display: flex;
+    animation: scroll 12s linear infinite;
+}
+
+.slider-content .slider-item img{
+    width: 500px;
+    height: 300px;
+    border: 1px solid #E5E4CB;
+}
+
+/* Animasyon */
+@keyframes scroll{
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(-100%);
+    }
+}
+
+.menu-section{
+    margin: auto;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    width: 60%;
+    border: 5px groove #E5E4CB;
+    background-image: url("img/menu-arkaplan.jpeg");
+    background-size: 93% 100%;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.ayrac{
+    width: 3px;
+    height: 500px;
+    background-color: #E5E4CB;
+}
+
+.urun .tatli-right{
+    width: 40%;
+    padding-right: 5%;
+}
+
+.urun .icecek-left{
+    width: 40%;
+    padding-left: 5%;  
+} 
+
+@media screen and (max-width:1000px){
+    .menu-section{
+        width: 90%;
+    }
+}
+
+@media screen and (max-width:600px){
+    .urun .tatli-right{
+        width: 100%;
+        padding-inline: 5%;
+    } 
+    .urun .icecek-left{
+        width: 100%;
+        padding-inline: 5%;
+    } 
+    .ayrac{
+        display: none;
+    }
+
+    .start-60{
+        left: 55%;
+    }
+}
